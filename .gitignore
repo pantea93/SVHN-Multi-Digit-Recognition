@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+.env
+.DS_Store
+data/
+checkpoints/
+*.pt
+*.pth
+*.npz
+*.zip

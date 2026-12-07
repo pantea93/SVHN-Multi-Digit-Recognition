@@ -1,0 +1,6 @@
+sequence_length,samples,correct_sequences,incorrect_sequences,sequence_accuracy
+1,2483,2380,103,95.851792
+2,8356,7993,363,95.655816
+3,2081,1959,122,94.137434
+4,146,129,17,88.356164
+5,2,0,2,0.0

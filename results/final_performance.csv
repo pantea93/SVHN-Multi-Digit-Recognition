@@ -1,0 +1,5 @@
+method,dataset,samples,correct_sequences,incorrect_sequences,length_accuracy,digit_accuracy,sequence_accuracy
+Previous three-model ensemble,Validation,3340,3070,270,98.2335,95.67,91.916168
+Advanced 11-model ensemble,Validation,3340,3104,236,98.592814,96.09343,92.934132
+Previous three-model ensemble,Official test,13068,12241,827,98.079278,96.777044,93.671564
+Advanced 11-model ensemble,Official test,13068,12461,607,98.637894,97.606792,95.355066

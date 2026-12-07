@@ -1,0 +1,4 @@
+error_category,count,percentage_of_errors
+One incorrect digit,380,62.602965
+Incorrect length,178,29.324547
+Multiple incorrect digits,49,8.072488

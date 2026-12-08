@@ -25,6 +25,7 @@ Automate the transcription of house numbers from supplied image regions. Unlike 
 
 - [Kaggle – Street View House Numbers (SVHN)](https://www.kaggle.com/datasets/stanfordu/street-view-house-numbers) — dataset download source used in this project.
 - [Stanford University – Original SVHN Dataset](http://ufldl.stanford.edu/housenumbers/) — original dataset source.
+  
 | Partition | Images |
 | --- | ---: |
 | Training split | 30,062 |
